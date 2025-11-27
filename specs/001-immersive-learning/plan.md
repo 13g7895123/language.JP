@@ -7,7 +7,7 @@
 
 建立一個日語沉浸式學習網站，核心功能為「句子→文法→單字」的學習流程。使用者透過對話句子學習日文，可點擊詞彙查看文法解析和單字卡。系統提供50音入門課程協助初學者，並具備複習功能和文化情境學習。
 
-技術方案採用 Nuxt 3 框架（純前端 SPA 模式），使用 JavaScript（非 TypeScript），資料透過 Composables 統一管理，目前儲存於 LocalStorage，預留 useApi composable 供未來後端整合。
+技術方案採用 Nuxt 3 框架（啟用 SSR 伺服器端渲染），使用 JavaScript（非 TypeScript），資料透過 Composables 統一管理，目前儲存於 LocalStorage，預留 useApi composable 供未來後端整合。
 
 ## 技術背景
 
@@ -16,9 +16,9 @@
 **儲存**: LocalStorage (目前), 預留 API 介面供未來後端整合  
 **測試**: Vitest (單元測試), Playwright (E2E 測試)  
 **目標平台**: 現代瀏覽器 (Chrome, Firefox, Safari, Edge 最新兩版)  
-**專案類型**: Web 應用程式 (純前端 SPA)  
+**專案類型**: Web 應用程式 (SSR + Hydration)  
 **效能目標**: 頁面載入 < 3秒 (3G 網路), 互動回應 < 200ms  
-**約束條件**: 離線可用 (PWA), 無 SSR 渲染, 避免 server/client hydration 錯誤  
+**約束條件**: 離線可用 (PWA), 啟用 SSR 渲染, 注意 server/client hydration 一致性  
 **規模/範圍**: MVP 階段約 10-15 頁面, 初期內建約 100 個對話句子
 
 ## Constitution Check
@@ -52,7 +52,7 @@ specs/001-immersive-learning/
 ### 原始碼 (專案根目錄)
 
 ```text
-nuxt.config.js           # Nuxt 設定 (ssr: false)
+nuxt.config.js           # Nuxt 設定 (ssr: true)
 app.vue                  # 應用程式根元件
 pages/
 ├── index.vue            # 首頁/學習儀表板

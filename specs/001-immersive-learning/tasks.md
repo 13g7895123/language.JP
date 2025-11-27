@@ -46,8 +46,8 @@
 
 ### 儲存與 API 抽象層
 
-- [ ] T008 建立 composables/useStorage.js (LocalStorage 封裝)
-- [ ] T009 建立 composables/useApi.js (API 預留介面)
+- [ ] T008 建立 composables/useStorage.js (LocalStorage 封裝，加入 process.client 檢查避免 SSR 錯誤)
+- [ ] T009 建立 composables/useApi.js (API 預留介面，加入 SSR 安全存取)
 - [ ] T010 [P] 建立 utils/validators.js (資料驗證工具)
 - [ ] T011 [P] 建立 utils/formatters.js (格式化工具)
 - [ ] T012 [P] 建立 utils/constants.js (常數定義)
@@ -72,7 +72,7 @@
 - [ ] T022 [P] 建立 components/common/AppFooter.vue (頁尾)
 - [ ] T023 [P] 建立 components/common/LoadingSpinner.vue (載入指示器)
 - [ ] T024 [P] 建立 components/common/ErrorMessage.vue (錯誤訊息)
-- [ ] T025 [P] 建立 components/common/AudioPlayer.vue (音頻播放)
+- [ ] T025 [P] 建立 components/common/AudioPlayer.vue (音頻播放，含瀏覽器不支援時的降級處理)
 
 ### 進度追蹤基礎
 
@@ -100,7 +100,7 @@
 - [ ] T031 [US1] 建立 composables/useLessons.js (對話句子資料管理)
 - [ ] T032 [US1] 建立 composables/useVocab.js (單字資料管理)
 - [ ] T033 [US1] 建立 composables/useGrammar.js (文法資料管理)
-- [ ] T034 建立 stores/lessons.js (Pinia 課程狀態)
+- [ ] T034 建立 stores/lessons.js (Pinia 對話句子狀態)
 
 ### 元件
 
@@ -220,7 +220,7 @@
 
 ### 離線功能
 
-- [ ] T065 建立 composables/useOffline.js (離線模式管理)
+- [ ] T065 建立 composables/useOffline.js (離線模式管理，包含「最後寫入優先」衝突處理與使用者通知)
 - [ ] T066 配置 PWA 模組和 Service Worker
 
 ### 效能優化
@@ -228,15 +228,20 @@
 - [ ] T067 [P] 實作 LocalStorage 資料快取策略
 - [ ] T068 [P] 優化靜態資源載入 (圖片、音頻懶載入)
 
+### 驗證
+
+- [ ] T069 驗證離線模式下可學習 50 個預下載句子 (SC-006)
+- [ ] T070 驗證衝突處理機制正確運作 (FR-008)
+
 ### 品質保證
 
-- [ ] T069 [P] 程式碼 JSDoc 註解完善
-- [ ] T070 [P] ESLint 錯誤修正
-- [ ] T071 執行 quickstart.md 驗證清單
+- [ ] T071 [P] 程式碼 JSDoc 註解完善
+- [ ] T072 [P] ESLint 錯誤修正
+- [ ] T073 執行 quickstart.md 驗證清單
 
 ### 文件
 
-- [ ] T072 [P] 更新 README.md 專案說明
+- [ ] T074 [P] 更新 README.md 專案說明
 
 ---
 
@@ -340,8 +345,8 @@ Developer B: US2 (T041-T050)
 | Phase 4: US2 | 10 | 50音課程 |
 | Phase 5: US3 | 6 | 複習追蹤 |
 | Phase 6: US4 | 8 | 文化情境 |
-| Phase 7: Polish | 8 | - |
-| **Total** | **72** | 4 Stories |
+| Phase 7: Polish | 10 | - |
+| **Total** | **74** | 4 Stories |
 
 ---
 

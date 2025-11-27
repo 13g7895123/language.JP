@@ -12,7 +12,7 @@
 ## 技術背景
 
 **語言/版本**: JavaScript (ES2022+), Node.js 20.x  
-**主要依賴**: Nuxt 3.x (SPA mode), Vue 3.x, Pinia (狀態管理)  
+**主要依賴**: Nuxt 3.x (SSR mode), Vue 3.x, Pinia (狀態管理)  
 **儲存**: LocalStorage (目前), 預留 API 介面供未來後端整合  
 **測試**: Vitest (單元測試), Playwright (E2E 測試)  
 **目標平台**: 現代瀏覽器 (Chrome, Firefox, Safari, Edge 最新兩版)  
@@ -28,9 +28,9 @@
 | 原則 | 狀態 | 說明 |
 |------|------|------|
 | I. 程式碼品質卓越 | ✅ 通過 | Composables 架構確保單一職責; ESLint 確保程式碼品質 |
-| II. 測試標準 | ⚠️ 需注意 | 需確保 Vitest 覆蓋率達 80%; E2E 測試涵蓋主要使用者流程 |
+| II. 測試標準 | ⚠️ 需注意 | 需確保 Vitest 覆蓋率達 80%; E2E 測試涵蓋主要使用者流程; 測試任務將於實作階段逐步加入 |
 | III. 使用者體驗一致性 | ✅ 通過 | 統一的 Composable 資料管理確保 UI 一致性; 錯誤訊息使用繁體中文 |
-| IV. 效能需求 | ✅ 通過 | SPA 模式 + PWA 離線支援滿足效能目標; 需建立效能基準測試 |
+| IV. 效能需求 | ✅ 通過 | SSR 模式 + PWA 離線支援滿足效能目標; 需建立效能基準測試 |
 | V. 本地化與文件語言 | ✅ 通過 | 所有文件、UI、錯誤訊息使用繁體中文 (zh-TW) |
 
 **Type Safety 例外說明**: 使用者明確要求不使用 TypeScript，改以 JSDoc 註解和 PropTypes 驗證確保型別安全，並透過 ESLint 規則強化程式碼品質。
@@ -99,7 +99,7 @@ composables/
 ├── useApi.js                # API 介面 (目前為 LocalStorage 實作, 預留後端整合)
 ├── useAuth.js               # 認證管理
 ├── useUser.js               # 使用者資料管理
-├── useLessons.js            # 對話句子資料管理
+├── useLessons.js            # 對話句子資料管理 (Sentence)
 ├── useVocab.js              # 單字資料管理
 ├── useGrammar.js            # 文法資料管理
 ├── useKana.js               # 50音資料管理
@@ -142,7 +142,7 @@ tests/
     └── review.spec.js       # 複習功能 E2E
 ```
 
-**結構決策**: 採用 Nuxt 3 標準目錄結構，以 `composables/` 統一管理所有資料存取邏輯。`useStorage.js` 作為儲存抽象層，目前實作 LocalStorage，未來可無縫切換至 API。`useApi.js` 預留完整的 RESTful API 介面定義，目前回傳模擬資料。
+**結構決策**: 採用 Nuxt 3 標準目錄結構，以 `composables/` 統一管理所有資料存取邏輯。`useStorage.js` 作為低層儲存抽象層，負責 LocalStorage 讀寫與 SSR 安全檢查；`useApi.js` 作為業務邏輯介面層，預留完整的 RESTful API 定義，目前回傳模擬資料，未來可無縫切換至真實後端。
 
 ## 複雜度追蹤
 

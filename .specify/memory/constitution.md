@@ -1,50 +1,126 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+  ============================================================================
+  SYNC IMPACT REPORT
+  ============================================================================
+  Version change: 0.0.0 → 1.0.0 (Initial constitution creation)
+  
+  Modified principles: N/A (initial creation)
+  
+  Added sections:
+    - Core Principles (4 principles)
+      * I. Code Quality Excellence
+      * II. Testing Standards
+      * III. User Experience Consistency
+      * IV. Performance Requirements
+    - Quality Gates
+    - Development Workflow
+    - Governance
+  
+  Removed sections: N/A (initial creation)
+  
+  Templates requiring updates:
+    ✅ plan-template.md - Constitution Check section already present
+    ✅ spec-template.md - Success criteria aligns with principles
+    ✅ tasks-template.md - Test-first workflow compatible
+  
+  Follow-up TODOs: None
+  ============================================================================
+-->
+
+# JP Language Project Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Code Quality Excellence
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+All code MUST adhere to the following non-negotiable standards:
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+- **Clean Code**: Code MUST be self-documenting with meaningful names for variables, functions, and types
+- **Single Responsibility**: Each module, class, and function MUST have one clear purpose
+- **DRY Principle**: Duplication MUST be eliminated through abstraction; shared logic belongs in reusable modules
+- **Type Safety**: Static typing MUST be used where available; dynamic types require explicit documentation and validation
+- **Error Handling**: All error paths MUST be explicitly handled; no silent failures allowed
+- **Code Review**: All changes MUST pass peer review before merge; reviewers MUST verify principle compliance
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+**Rationale**: High code quality reduces maintenance burden, improves onboarding speed, and prevents defect accumulation that compounds over time.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### II. Testing Standards
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+Testing is MANDATORY and follows strict discipline:
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+- **Test-First Development**: Tests MUST be written before implementation; Red-Green-Refactor cycle strictly enforced
+- **Coverage Requirements**: New code MUST achieve minimum 80% line coverage; critical paths MUST have 100% branch coverage
+- **Test Pyramid**: Unit tests form the base (fast, isolated); integration tests verify component interactions; E2E tests validate user journeys
+- **Contract Testing**: API contracts MUST have dedicated contract tests; breaking changes require migration plan
+- **Test Independence**: Each test MUST be independently runnable; no test ordering dependencies allowed
+- **Continuous Integration**: All tests MUST pass before merge; flaky tests MUST be fixed or quarantined immediately
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+**Rationale**: Comprehensive testing enables confident refactoring, catches regressions early, and serves as living documentation of system behavior.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### III. User Experience Consistency
+
+User-facing functionality MUST maintain consistent, predictable behavior:
+
+- **Interface Contracts**: Public APIs and UI patterns MUST be stable; breaking changes require deprecation cycle
+- **Error Messages**: All user-facing errors MUST be actionable with clear guidance on resolution
+- **Feedback Loops**: Operations MUST provide progress indication; long operations MUST be interruptible
+- **Accessibility**: UI components MUST meet WCAG 2.1 AA standards where applicable
+- **Documentation**: User-facing features MUST have corresponding documentation updated atomically with code changes
+- **Backward Compatibility**: Existing workflows MUST continue working; new features extend rather than replace
+
+**Rationale**: Consistent UX builds user trust, reduces support burden, and enables users to build reliable workflows on top of the system.
+
+### IV. Performance Requirements
+
+Performance is a feature, not an afterthought:
+
+- **Baseline Metrics**: Performance targets MUST be defined before implementation; targets documented in spec
+- **Measurement**: Performance MUST be measured, not assumed; benchmarks required for critical paths
+- **Resource Efficiency**: Memory and CPU usage MUST be profiled for resource-intensive operations
+- **Scalability**: Design MUST consider 10x growth; bottlenecks documented and tracked
+- **Latency Budgets**: User-facing operations MUST complete within defined latency budgets (default: p95 < 200ms for interactive, p95 < 2s for batch)
+- **Regression Prevention**: Performance benchmarks MUST be part of CI; regressions block merge
+
+**Rationale**: Performance directly impacts user experience and operational costs; early attention prevents expensive rewrites.
+
+## Quality Gates
+
+All changes MUST pass these gates before merge:
+
+| Gate | Requirement | Enforcement |
+|------|-------------|-------------|
+| Lint | Zero warnings | CI automated |
+| Type Check | Zero errors | CI automated |
+| Unit Tests | 100% pass, ≥80% coverage | CI automated |
+| Integration Tests | 100% pass | CI automated |
+| Performance | No regression >5% | CI automated |
+| Code Review | Approved by 1+ reviewer | PR required |
+| Documentation | Updated if user-facing | Review checklist |
+
+## Development Workflow
+
+All feature development follows this workflow:
+
+1. **Specification**: Define user stories and acceptance criteria (`/speckit.specify`)
+2. **Planning**: Create implementation plan with constitution compliance check (`/speckit.plan`)
+3. **Task Breakdown**: Generate granular tasks from plan (`/speckit.tasks`)
+4. **Implementation**: Execute tasks following test-first discipline (`/speckit.implement`)
+5. **Review**: Verify all quality gates pass; check principle compliance
+6. **Merge**: Squash-merge to main with conventional commit message
+
+**Branch Strategy**: Feature branches MUST be short-lived (<1 week); long-running branches require explicit justification.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other development practices for this project:
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+- **Supremacy**: When conflicts arise, constitution principles take precedence
+- **Compliance Verification**: All PRs and code reviews MUST verify compliance with these principles
+- **Amendment Process**: Changes require documented rationale, impact assessment, and explicit approval
+- **Version Control**: Constitution follows semantic versioning (MAJOR.MINOR.PATCH)
+  - MAJOR: Principle removal or incompatible redefinition
+  - MINOR: New principle or significant expansion
+  - PATCH: Clarification or wording refinement
+- **Review Cadence**: Constitution reviewed quarterly for relevance and effectiveness
+
+**Version**: 1.0.0 | **Ratified**: 2025-11-27 | **Last Amended**: 2025-11-27

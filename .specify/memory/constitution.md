@@ -2,28 +2,23 @@
   ============================================================================
   SYNC IMPACT REPORT
   ============================================================================
-  Version change: 0.0.0 → 1.0.0 (Initial constitution creation)
+  Version change: 1.0.0 → 1.1.0 (Amendment: Localization/Documentation Language)
   
-  Modified principles: N/A (initial creation)
+  Modified principles: N/A (no existing principles modified)
   
   Added sections:
-    - Core Principles (4 principles)
-      * I. Code Quality Excellence
-      * II. Testing Standards
-      * III. User Experience Consistency
-      * IV. Performance Requirements
-    - Quality Gates
-    - Development Workflow
-    - Governance
+    - New Principle V: Localization & Documentation Language
   
-  Removed sections: N/A (initial creation)
+  Removed sections: N/A (no principles removed)
   
   Templates requiring updates:
-    ✅ plan-template.md - Constitution Check section already present
-    ✅ spec-template.md - Success criteria aligns with principles
-    ✅ tasks-template.md - Test-first workflow compatible
+    ⚠️ spec-template.md - Status reference to zh-TW requirement pending
+    ⚠️ plan-template.md - Scope documentation may need zh-TW section emphasis
+    ✅ tasks-template.md - No changes needed
   
-  Follow-up TODOs: None
+  Follow-up TODOs:
+    - Review spec-template.md for zh-TW guidance in user stories
+    - Confirm all agents output zh-TW when generating specs/plans
   ============================================================================
 -->
 
@@ -83,6 +78,20 @@ Performance is a feature, not an afterthought:
 
 **Rationale**: Performance directly impacts user experience and operational costs; early attention prevents expensive rewrites.
 
+### V. Localization & Documentation Language
+
+All specifications, plans, and user-facing documentation MUST be written in Traditional Chinese (zh-TW):
+
+- **Specifications**: Feature specifications (`spec.md`) MUST be authored in Traditional Chinese
+- **Plans**: Implementation plans (`plan.md`, research, data models) MUST be authored in Traditional Chinese
+- **User Documentation**: All user-facing documentation, help text, and guides MUST be in Traditional Chinese
+- **API Documentation**: Public API documentation MUST be in Traditional Chinese; code comments in Traditional Chinese
+- **Error Messages**: User-visible error messages and logs MUST be in Traditional Chinese
+- **Internal Documentation**: Code comments and internal documentation MUST be in Traditional Chinese for consistency
+- **Exception**: Technical specifications for external systems, standards, or third-party integrations may use English if unavailable in Chinese
+
+**Rationale**: Traditional Chinese documentation ensures accessibility for the primary user and development community; consistency improves comprehension and reduces translation errors.
+
 ## Quality Gates
 
 All changes MUST pass these gates before merge:
@@ -96,6 +105,7 @@ All changes MUST pass these gates before merge:
 | Performance | No regression >5% | CI automated |
 | Code Review | Approved by 1+ reviewer | PR required |
 | Documentation | Updated if user-facing | Review checklist |
+| Language | Specifications in zh-TW | PR checklist |
 
 ## Development Workflow
 
@@ -123,4 +133,4 @@ This constitution supersedes all other development practices for this project:
   - PATCH: Clarification or wording refinement
 - **Review Cadence**: Constitution reviewed quarterly for relevance and effectiveness
 
-**Version**: 1.0.0 | **Ratified**: 2025-11-27 | **Last Amended**: 2025-11-27
+**Version**: 1.1.0 | **Ratified**: 2025-11-27 | **Last Amended**: 2025-11-27

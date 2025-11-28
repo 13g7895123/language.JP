@@ -46,40 +46,40 @@
 
 ### 儲存與 API 抽象層
 
-- [ ] T008 建立 composables/useStorage.js (LocalStorage 封裝，加入 process.client 檢查避免 SSR 錯誤)
-- [ ] T009 建立 composables/useApi.js (API 預留介面，加入 SSR 安全存取)
-- [ ] T010 [P] 建立 utils/validators.js (資料驗證工具)
-- [ ] T011 [P] 建立 utils/formatters.js (格式化工具)
-- [ ] T012 [P] 建立 utils/constants.js (常數定義)
+- [X] T008 建立 composables/useStorage.js (LocalStorage 封裝，加入 process.client 檢查避免 SSR 錯誤)
+- [X] T009 建立 composables/useApi.js (API 預留介面，加入 SSR 安全存取)
+- [X] T010 [P] 建立 utils/validators.js (資料驗證工具)
+- [X] T011 [P] 建立 utils/formatters.js (格式化工具)
+- [X] T012 [P] 建立 utils/constants.js (常數定義)
 
 ### 認證框架
 
-- [ ] T013 建立 composables/useAuth.js (認證管理 Composable)
-- [ ] T014 建立 stores/auth.js (Pinia 認證狀態)
-- [ ] T015 [P] 建立 pages/auth/login.vue (登入頁)
-- [ ] T016 [P] 建立 pages/auth/register.vue (註冊頁含程度評估)
+- [X] T013 建立 composables/useAuth.js (認證管理 Composable)
+- [X] T014 建立 stores/auth.js (Pinia 認證狀態)
+- [X] T015 [P] 建立 pages/auth/login.vue (登入頁)
+- [X] T016 [P] 建立 pages/auth/register.vue (註冊頁含程度評估)
 
 ### 使用者管理
 
-- [ ] T017 建立 composables/useUser.js (使用者資料管理)
-- [ ] T018 建立 stores/user.js (Pinia 使用者狀態)
-- [ ] T019 建立 pages/profile/index.vue (個人資訊頁)
-- [ ] T020 [P] 建立 pages/settings.vue (設定頁)
+- [X] T017 建立 composables/useUser.js (使用者資料管理)
+- [X] T018 建立 stores/user.js (Pinia 使用者狀態)
+- [X] T019 建立 pages/profile/index.vue (個人資訊頁)
+- [X] T020 [P] 建立 pages/settings.vue (設定頁)
 
 ### 通用元件
 
-- [ ] T021 [P] 建立 components/common/AppHeader.vue (頁首導航)
-- [ ] T022 [P] 建立 components/common/AppFooter.vue (頁尾)
-- [ ] T023 [P] 建立 components/common/LoadingSpinner.vue (載入指示器)
-- [ ] T024 [P] 建立 components/common/ErrorMessage.vue (錯誤訊息)
-- [ ] T025 [P] 建立 components/common/AudioPlayer.vue (音頻播放，含瀏覽器不支援時的降級處理)
+- [X] T021 [P] 建立 components/common/AppHeader.vue (頁首導航)
+- [X] T022 [P] 建立 components/common/AppFooter.vue (頁尾)
+- [X] T023 [P] 建立 components/common/LoadingSpinner.vue (載入指示器)
+- [X] T024 [P] 建立 components/common/ErrorMessage.vue (錯誤訊息)
+- [X] T025 [P] 建立 components/common/AudioPlayer.vue (音頻播放，含瀏覽器不支援時的降級處理)
 
 ### 進度追蹤基礎
 
-- [ ] T026 建立 composables/useProgress.js (學習進度管理)
-- [ ] T027 建立 stores/progress.js (Pinia 進度狀態)
+- [X] T026 建立 composables/useProgress.js (學習進度管理)
+- [X] T027 建立 stores/progress.js (Pinia 進度狀態)
 
-**Checkpoint**: 基礎架構完成 - 可開始實作用戶故事
+**Checkpoint**: 基礎架構完成 ✅ - 可開始實作用戶故事
 
 ---
 
@@ -91,28 +91,28 @@
 
 ### 靜態資料準備
 
-- [ ] T028 [P] [US1] 建立 assets/data/sentences.json (對話句子資料)
-- [ ] T029 [P] [US1] 建立 assets/data/vocabulary.json (單字庫資料)
-- [ ] T030 [P] [US1] 建立 assets/data/grammar.json (文法規則資料)
+- [X] T028 [P] [US1] 建立 assets/data/sentences.json (對話句子資料)
+- [X] T029 [P] [US1] 建立 assets/data/vocabulary.json (單字庫資料)
+- [X] T030 [P] [US1] 建立 assets/data/grammar.json (文法規則資料)
 
 ### Composables
 
-- [ ] T031 [US1] 建立 composables/useLessons.js (對話句子資料管理)
-- [ ] T032 [US1] 建立 composables/useVocab.js (單字資料管理)
-- [ ] T033 [US1] 建立 composables/useGrammar.js (文法資料管理)
-- [ ] T034 建立 stores/lessons.js (Pinia 對話句子狀態)
+- [X] T031 [US1] 建立 composables/useLessons.js (對話句子資料管理)
+- [X] T032 [US1] 建立 composables/useVocab.js (單字資料管理)
+- [X] T033 [US1] 建立 composables/useGrammar.js (文法資料管理)
+- [X] T034 建立 stores/lessons.js (Pinia 對話句子狀態)
 
 ### 元件
 
-- [ ] T035 [P] [US1] 建立 components/lesson/SentenceCard.vue (對話句子卡片)
-- [ ] T036 [P] [US1] 建立 components/lesson/WordHighlight.vue (可點擊詞彙)
-- [ ] T037 [P] [US1] 建立 components/lesson/GrammarDetail.vue (文法詳解面板)
-- [ ] T038 [P] [US1] 建立 components/lesson/VocabCard.vue (單字卡元件)
+- [X] T035 [P] [US1] 建立 components/lesson/SentenceCard.vue (對話句子卡片)
+- [X] T036 [P] [US1] 建立 components/lesson/WordHighlight.vue (可點擊詞彙)
+- [X] T037 [P] [US1] 建立 components/lesson/GrammarDetail.vue (文法詳解面板)
+- [X] T038 [P] [US1] 建立 components/lesson/VocabCard.vue (單字卡元件)
 
 ### 頁面
 
-- [ ] T039 [US1] 建立 pages/index.vue (首頁/學習儀表板)
-- [ ] T040 [US1] 建立 pages/lesson/[id].vue (對話句子學習頁)
+- [X] T039 [US1] 建立 pages/index.vue (首頁/學習儀表板)
+- [X] T040 [US1] 建立 pages/lesson/[id].vue (對話句子學習頁)
 
 **Checkpoint**: User Story 1 完成 - 可獨立測試核心學習流程
 
@@ -126,28 +126,28 @@
 
 ### 靜態資料準備
 
-- [ ] T041 [P] [US2] 建立 assets/data/kana.json (50音資料：平假名+片假名)
+- [X] T041 [P] [US2] 建立 assets/data/kana.json (50音資料：平假名+片假名)
 
 ### Composable
 
-- [ ] T042 [US2] 建立 composables/useKana.js (50音資料管理與測驗邏輯)
+- [X] T042 [US2] 建立 composables/useKana.js (50音資料管理與測驗邏輯)
 
 ### 元件
 
-- [ ] T043 [P] [US2] 建立 components/kana/KanaTable.vue (50音表格)
-- [ ] T044 [P] [US2] 建立 components/kana/KanaCard.vue (單一假名卡片)
-- [ ] T045 [P] [US2] 建立 components/kana/StrokeAnimation.vue (筆順動畫)
-- [ ] T046 [P] [US2] 建立 components/kana/KanaQuiz.vue (50音測驗)
+- [X] T043 [P] [US2] 建立 components/kana/KanaTable.vue (50音表格)
+- [X] T044 [P] [US2] 建立 components/kana/KanaCard.vue (單一假名卡片)
+- [X] T045 [P] [US2] 建立 components/kana/StrokeAnimation.vue (筆順動畫)
+- [X] T046 [P] [US2] 建立 components/kana/KanaQuiz.vue (50音測驗)
 
 ### 頁面
 
-- [ ] T047 [US2] 建立 pages/kana/index.vue (50音課程首頁)
-- [ ] T048 [US2] 建立 pages/kana/practice.vue (50音練習頁)
+- [X] T047 [US2] 建立 pages/kana/index.vue (50音課程首頁)
+- [X] T048 [US2] 建立 pages/kana/practice.vue (50音練習頁)
 
 ### 整合
 
-- [ ] T049 [US2] 在 pages/auth/register.vue 加入程度偵測與50音推薦邏輯
-- [ ] T050 [US2] 在 pages/index.vue 加入50音未完成提示
+- [X] T049 [US2] 在 pages/auth/register.vue 加入程度偵測與50音推薦邏輯
+- [X] T050 [US2] 在 pages/index.vue 加入50音未完成提示
 
 **Checkpoint**: User Story 2 完成 - 可獨立測試50音課程
 

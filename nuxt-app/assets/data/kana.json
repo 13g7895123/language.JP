@@ -1,0 +1,253 @@
+{
+  "hiragana": [
+    {
+      "id": "h001",
+      "character": "あ",
+      "romaji": "a",
+      "pronunciation": "ah",
+      "strokeOrder": ["1", "2"],
+      "strokeCount": 2,
+      "example": "赤 (あか) - 紅色",
+      "exampleMeaning": "red",
+      "mnemonic": "像字母 'a' 的形狀",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "h002",
+      "character": "い",
+      "romaji": "i",
+      "pronunciation": "ee",
+      "strokeOrder": ["1", "2"],
+      "strokeCount": 2,
+      "example": "犬 (いぬ) - 狗",
+      "exampleMeaning": "dog",
+      "mnemonic": "上面像眉毛，下面像嘴巴",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "h003",
+      "character": "う",
+      "romaji": "u",
+      "pronunciation": "oo",
+      "strokeOrder": ["1", "2", "3"],
+      "strokeCount": 3,
+      "example": "馬 (うま) - 馬",
+      "exampleMeaning": "horse",
+      "mnemonic": "看起來像一個開放的形狀",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "h004",
+      "character": "え",
+      "romaji": "e",
+      "pronunciation": "eh",
+      "strokeOrder": ["1", "2", "3"],
+      "strokeCount": 3,
+      "example": "絵 (え) - 畫",
+      "exampleMeaning": "picture",
+      "mnemonic": "像一個門框",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "h005",
+      "character": "お",
+      "romaji": "o",
+      "pronunciation": "oh",
+      "strokeOrder": ["1", "2", "3", "4"],
+      "strokeCount": 4,
+      "example": "女 (おんな) - 女人",
+      "exampleMeaning": "woman",
+      "mnemonic": "圓形代表 'o' 的發音",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "h006",
+      "character": "か",
+      "romaji": "ka",
+      "pronunciation": "kah",
+      "strokeOrder": ["1", "2", "3"],
+      "strokeCount": 3,
+      "example": "紙 (かみ) - 紙張",
+      "exampleMeaning": "paper",
+      "mnemonic": "像一個鉤子形狀",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "h007",
+      "character": "き",
+      "romaji": "ki",
+      "pronunciation": "kee",
+      "strokeOrder": ["1", "2", "3"],
+      "strokeCount": 3,
+      "example": "木 (き) - 樹木",
+      "exampleMeaning": "tree",
+      "mnemonic": "三根樹枝代表樹木",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "h008",
+      "character": "く",
+      "romaji": "ku",
+      "pronunciation": "koo",
+      "strokeOrder": ["1", "2"],
+      "strokeCount": 2,
+      "example": "口 (くち) - 嘴巴",
+      "exampleMeaning": "mouth",
+      "mnemonic": "彎曲形狀",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "h009",
+      "character": "け",
+      "romaji": "ke",
+      "pronunciation": "keh",
+      "strokeOrder": ["1", "2", "3"],
+      "strokeCount": 3,
+      "example": "毛 (け) - 頭髮",
+      "exampleMeaning": "hair",
+      "mnemonic": "像毛髮一樣",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "h010",
+      "character": "こ",
+      "romaji": "ko",
+      "pronunciation": "koh",
+      "strokeOrder": ["1", "2", "3"],
+      "strokeCount": 3,
+      "example": "心 (こころ) - 心",
+      "exampleMeaning": "heart",
+      "mnemonic": "像心臟形狀",
+      "difficulty": "beginner"
+    }
+  ],
+  "katakana": [
+    {
+      "id": "k001",
+      "character": "ア",
+      "romaji": "a",
+      "pronunciation": "ah",
+      "strokeOrder": ["1", "2", "3"],
+      "strokeCount": 3,
+      "example": "アメリカ - 美國",
+      "exampleMeaning": "America",
+      "mnemonic": "尖銳的形狀代表外來語",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "k002",
+      "character": "イ",
+      "romaji": "i",
+      "pronunciation": "ee",
+      "strokeOrder": ["1", "2", "3"],
+      "strokeCount": 3,
+      "example": "イギリス - 英國",
+      "exampleMeaning": "England",
+      "mnemonic": "像垂直的線條",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "k003",
+      "character": "ウ",
+      "romaji": "u",
+      "pronunciation": "oo",
+      "strokeOrder": ["1", "2"],
+      "strokeCount": 2,
+      "example": "ウイスキー - 威士忌",
+      "exampleMeaning": "whiskey",
+      "mnemonic": "像字母 'U' 的形狀",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "k004",
+      "character": "エ",
+      "romaji": "e",
+      "pronunciation": "eh",
+      "strokeOrder": ["1", "2", "3"],
+      "strokeCount": 3,
+      "example": "エレベーター - 電梯",
+      "exampleMeaning": "elevator",
+      "mnemonic": "像一個門框結構",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "k005",
+      "character": "オ",
+      "romaji": "o",
+      "pronunciation": "oh",
+      "strokeOrder": ["1", "2", "3"],
+      "strokeCount": 3,
+      "example": "オレンジ - 橙色",
+      "exampleMeaning": "orange",
+      "mnemonic": "圓形代表 'o' 音",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "k006",
+      "character": "カ",
+      "romaji": "ka",
+      "pronunciation": "kah",
+      "strokeOrder": ["1", "2", "3"],
+      "strokeCount": 3,
+      "example": "カメラ - 相機",
+      "exampleMeaning": "camera",
+      "mnemonic": "像一個鉤子",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "k007",
+      "character": "キ",
+      "romaji": "ki",
+      "pronunciation": "kee",
+      "strokeOrder": ["1", "2", "3"],
+      "strokeCount": 3,
+      "example": "キー - 鑰匙",
+      "exampleMeaning": "key",
+      "mnemonic": "像一把鑰匙",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "k008",
+      "character": "ク",
+      "romaji": "ku",
+      "pronunciation": "koo",
+      "strokeOrder": ["1", "2"],
+      "strokeCount": 2,
+      "example": "クッキー - 餅乾",
+      "exampleMeaning": "cookie",
+      "mnemonic": "彎曲形狀",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "k009",
+      "character": "ケ",
+      "romaji": "ke",
+      "pronunciation": "keh",
+      "strokeOrder": ["1", "2", "3"],
+      "strokeCount": 3,
+      "example": "ケーキ - 蛋糕",
+      "exampleMeaning": "cake",
+      "mnemonic": "尖銳的筆劃",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "k010",
+      "character": "コ",
+      "romaji": "ko",
+      "pronunciation": "koh",
+      "strokeOrder": ["1", "2", "3"],
+      "strokeCount": 3,
+      "example": "コンピューター - 電腦",
+      "exampleMeaning": "computer",
+      "mnemonic": "像幾個方塊",
+      "difficulty": "beginner"
+    }
+  ],
+  "statistics": {
+    "totalHiragana": 46,
+    "totalKatakana": 46,
+    "totalCombinations": 73,
+    "recommendedLearningDays": 14,
+    "dailyTarget": 7
+  }
+}

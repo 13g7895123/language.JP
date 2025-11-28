@@ -1,0 +1,57 @@
+[
+  {
+    "id": "w001",
+    "word": "わたし",
+    "kanji": "私",
+    "hiragana": "わたし",
+    "meaning": "I, me",
+    "partOfSpeech": "noun",
+    "example": "私は学生です。",
+    "exampleMeaning": "I am a student.",
+    "audioUrl": "/audio/w001.mp3"
+  },
+  {
+    "id": "w002",
+    "word": "名前",
+    "kanji": "名前",
+    "hiragana": "なまえ",
+    "meaning": "name",
+    "partOfSpeech": "noun",
+    "example": "田中が私の名前です。",
+    "exampleMeaning": "Tanaka is my name.",
+    "audioUrl": "/audio/w002.mp3"
+  },
+  {
+    "id": "w003",
+    "word": "です",
+    "kanji": "です",
+    "hiragana": "です",
+    "meaning": "to be (polite)",
+    "partOfSpeech": "verb",
+    "example": "私は田中です。",
+    "exampleMeaning": "I am Tanaka.",
+    "audioUrl": "/audio/w003.mp3"
+  },
+  {
+    "id": "w004",
+    "word": "水",
+    "kanji": "水",
+    "hiragana": "みず",
+    "meaning": "water",
+    "partOfSpeech": "noun",
+    "example": "冷たい水が好きです。",
+    "exampleMeaning": "I like cold water.",
+    "audioUrl": "/audio/w004.mp3"
+  },
+  {
+    "id": "w005",
+    "word": "どこ",
+    "kanji": "何処",
+    "hiragana": "どこ",
+    "meaning": "where",
+    "partOfSpeech": "adverb",
+    "example": "トイレはどこですか？",
+    "exampleMeaning": "Where is the toilet?",
+    "audioUrl": "/audio/w005.mp3"
+  }
+]

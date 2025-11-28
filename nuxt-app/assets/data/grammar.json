@@ -1,0 +1,47 @@
+[
+  {
+    "id": "g001",
+    "pattern": "は (topic particle)",
+    "explanation": "は (wa) is the topic particle. It marks the subject of the sentence.",
+    "example": "私は学生です。",
+    "exampleMeaning": "I am a student. (I, as for me, am a student)",
+    "level": "beginner",
+    "relatedSentences": ["s003", "s005"]
+  },
+  {
+    "id": "g002",
+    "pattern": "の (possessive particle)",
+    "explanation": "の (no) shows possession or relationship between nouns.",
+    "example": "私の名前",
+    "exampleMeaning": "my name",
+    "level": "beginner",
+    "relatedSentences": ["s003"]
+  },
+  {
+    "id": "g003",
+    "pattern": "です (copula)",
+    "explanation": "です is a polite form of the copula. It means 'to be' and connects nouns.",
+    "example": "私は田中です。",
+    "exampleMeaning": "I am Tanaka.",
+    "level": "beginner",
+    "relatedSentences": ["s003"]
+  },
+  {
+    "id": "g004",
+    "pattern": "を (object particle)",
+    "explanation": "を (o) marks the direct object of a verb.",
+    "example": "お水をください。",
+    "exampleMeaning": "Please give me water.",
+    "level": "beginner",
+    "relatedSentences": ["s004"]
+  },
+  {
+    "id": "g005",
+    "pattern": "か (question particle)",
+    "explanation": "か marks a sentence as a question. It goes at the end of the sentence.",
+    "example": "トイレはどこですか？",
+    "exampleMeaning": "Where is the toilet?",
+    "level": "beginner",
+    "relatedSentences": ["s005"]
+  }
+]

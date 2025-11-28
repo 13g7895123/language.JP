@@ -1,0 +1,518 @@
+[
+  {
+    "id": "d001",
+    "title": "早晨問候",
+    "situation": "日常會話",
+    "context": "早上在公司遇到同事",
+    "difficulty": "beginner",
+    "audioUrl": "/audio/dialogues/d001.mp3",
+    "lines": [
+      {
+        "speaker": "A",
+        "speakerName": "田中",
+        "japanese": "おはようございます。",
+        "segments": [
+          { "text": "おはようございます。" }
+        ],
+        "romaji": "Ohayou gozaimasu.",
+        "translation": "早安。",
+        "audioUrl": "/audio/dialogues/d001-1.mp3"
+      },
+      {
+        "speaker": "B",
+        "speakerName": "佐藤",
+        "japanese": "おはようございます。今日もいい天気ですね。",
+        "segments": [
+          { "text": "おはようございます。" },
+          { "text": "今日", "reading": "きょう" },
+          { "text": "も" },
+          { "text": "いい" },
+          { "text": "天気", "reading": "てんき" },
+          { "text": "ですね。" }
+        ],
+        "romaji": "Ohayou gozaimasu. Kyou mo ii tenki desu ne.",
+        "translation": "早安。今天天氣也很好呢。",
+        "audioUrl": "/audio/dialogues/d001-2.mp3",
+        "highlights": [
+          { "text": "今日", "meaning": "今天", "type": "vocab" },
+          { "text": "天気", "meaning": "天氣", "type": "vocab" },
+          { "text": "〜ですね", "meaning": "表示確認或感嘆", "type": "grammar" }
+        ]
+      },
+      {
+        "speaker": "A",
+        "speakerName": "田中",
+        "japanese": "そうですね。今週はずっと晴れみたいですよ。",
+        "segments": [
+          { "text": "そうですね。" },
+          { "text": "今週", "reading": "こんしゅう" },
+          { "text": "はずっと" },
+          { "text": "晴", "reading": "は" },
+          { "text": "れみたいですよ。" }
+        ],
+        "romaji": "Sou desu ne. Konshuu wa zutto hare mitai desu yo.",
+        "translation": "是啊。這週好像一直都是晴天呢。",
+        "audioUrl": "/audio/dialogues/d001-3.mp3",
+        "highlights": [
+          { "text": "今週", "meaning": "這週", "type": "vocab" },
+          { "text": "ずっと", "meaning": "一直", "type": "vocab" },
+          { "text": "〜みたい", "meaning": "好像～", "type": "grammar" }
+        ]
+      }
+    ],
+    "learningPoints": [
+      {
+        "title": "〜ですね",
+        "explanation": "用於尋求對方同意或表示感嘆，語氣較柔和"
+      },
+      {
+        "title": "〜みたい",
+        "explanation": "表示推測「好像～」，比「〜そう」更口語化"
+      }
+    ],
+    "culturalNote": "日本人見面時常以天氣作為開場話題，這是一種禮貌的社交方式，可以輕鬆地開始對話。",
+    "relatedSentences": ["s001", "s002"]
+  },
+  {
+    "id": "d002",
+    "title": "自我介紹",
+    "situation": "初次見面",
+    "context": "新進員工第一天上班",
+    "difficulty": "beginner",
+    "audioUrl": "/audio/dialogues/d002.mp3",
+    "lines": [
+      {
+        "speaker": "A",
+        "speakerName": "新人",
+        "japanese": "はじめまして。私は山田と申します。",
+        "segments": [
+          { "text": "はじめまして。" },
+          { "text": "私", "reading": "わたし" },
+          { "text": "は" },
+          { "text": "山田", "reading": "やまだ" },
+          { "text": "と" },
+          { "text": "申", "reading": "もう" },
+          { "text": "します。" }
+        ],
+        "romaji": "Hajimemashite. Watashi wa Yamada to moushimasu.",
+        "translation": "初次見面。我叫山田。",
+        "audioUrl": "/audio/dialogues/d002-1.mp3",
+        "highlights": [
+          { "text": "はじめまして", "meaning": "初次見面", "type": "vocab" },
+          { "text": "〜と申します", "meaning": "敬語：我叫～", "type": "grammar" }
+        ]
+      },
+      {
+        "speaker": "B",
+        "speakerName": "前輩",
+        "japanese": "はじめまして。鈴木です。よろしくお願いします。",
+        "segments": [
+          { "text": "はじめまして。" },
+          { "text": "鈴木", "reading": "すずき" },
+          { "text": "です。よろしくお" },
+          { "text": "願", "reading": "ねが" },
+          { "text": "いします。" }
+        ],
+        "romaji": "Hajimemashite. Suzuki desu. Yoroshiku onegaishimasu.",
+        "translation": "初次見面。我是鈴木。請多指教。",
+        "audioUrl": "/audio/dialogues/d002-2.mp3",
+        "highlights": [
+          { "text": "よろしくお願いします", "meaning": "請多指教", "type": "vocab" }
+        ]
+      },
+      {
+        "speaker": "A",
+        "speakerName": "新人",
+        "japanese": "こちらこそ、よろしくお願いします。",
+        "segments": [
+          { "text": "こちらこそ、よろしくお" },
+          { "text": "願", "reading": "ねが" },
+          { "text": "いします。" }
+        ],
+        "romaji": "Kochira koso, yoroshiku onegaishimasu.",
+        "translation": "我才要請您多指教。",
+        "audioUrl": "/audio/dialogues/d002-3.mp3",
+        "highlights": [
+          { "text": "こちらこそ", "meaning": "我才是（回應用語）", "type": "grammar" }
+        ]
+      }
+    ],
+    "learningPoints": [
+      {
+        "title": "〜と申します",
+        "explanation": "「〜です」的謙讓語，用於正式場合自我介紹時"
+      },
+      {
+        "title": "こちらこそ",
+        "explanation": "用於回應對方的感謝或請求，表示「我才是」"
+      }
+    ],
+    "culturalNote": "日本人初次見面時會交換名片（名刺交換），並鞠躬致意。「よろしくお願いします」是非常重要的社交用語。",
+    "relatedSentences": ["s003"]
+  },
+  {
+    "id": "d003",
+    "title": "點餐",
+    "situation": "餐廳",
+    "context": "在日本餐廳點餐",
+    "difficulty": "beginner",
+    "audioUrl": "/audio/dialogues/d003.mp3",
+    "lines": [
+      {
+        "speaker": "店員",
+        "speakerName": "店員",
+        "japanese": "いらっしゃいませ。ご注文はお決まりですか？",
+        "segments": [
+          { "text": "いらっしゃいませ。ご" },
+          { "text": "注文", "reading": "ちゅうもん" },
+          { "text": "はお" },
+          { "text": "決", "reading": "き" },
+          { "text": "まりですか？" }
+        ],
+        "romaji": "Irasshaimase. Gochuumon wa okimari desu ka?",
+        "translation": "歡迎光臨。請問您決定好要點什麼了嗎？",
+        "audioUrl": "/audio/dialogues/d003-1.mp3",
+        "highlights": [
+          { "text": "いらっしゃいませ", "meaning": "歡迎光臨", "type": "vocab" },
+          { "text": "ご注文", "meaning": "點餐（敬語）", "type": "vocab" }
+        ]
+      },
+      {
+        "speaker": "客人",
+        "speakerName": "客人",
+        "japanese": "はい。ラーメンを一つください。",
+        "segments": [
+          { "text": "はい。ラーメンを" },
+          { "text": "一", "reading": "ひと" },
+          { "text": "つください。" }
+        ],
+        "romaji": "Hai. Raamen o hitotsu kudasai.",
+        "translation": "好的。請給我一碗拉麵。",
+        "audioUrl": "/audio/dialogues/d003-2.mp3",
+        "highlights": [
+          { "text": "一つ", "meaning": "一個", "type": "vocab" },
+          { "text": "〜をください", "meaning": "請給我～", "type": "grammar" }
+        ]
+      },
+      {
+        "speaker": "店員",
+        "speakerName": "店員",
+        "japanese": "かしこまりました。お飲み物はいかがですか？",
+        "segments": [
+          { "text": "かしこまりました。お" },
+          { "text": "飲", "reading": "の" },
+          { "text": "み" },
+          { "text": "物", "reading": "もの" },
+          { "text": "はいかがですか？" }
+        ],
+        "romaji": "Kashikomarimashita. Onomimono wa ikaga desu ka?",
+        "translation": "好的，我知道了。請問需要飲料嗎？",
+        "audioUrl": "/audio/dialogues/d003-3.mp3",
+        "highlights": [
+          { "text": "かしこまりました", "meaning": "好的（敬語）", "type": "vocab" },
+          { "text": "いかがですか", "meaning": "如何呢？（敬語）", "type": "grammar" }
+        ]
+      },
+      {
+        "speaker": "客人",
+        "speakerName": "客人",
+        "japanese": "お水をお願いします。",
+        "segments": [
+          { "text": "お" },
+          { "text": "水", "reading": "みず" },
+          { "text": "をお" },
+          { "text": "願", "reading": "ねが" },
+          { "text": "いします。" }
+        ],
+        "romaji": "Omizu o onegaishimasu.",
+        "translation": "請給我水。",
+        "audioUrl": "/audio/dialogues/d003-4.mp3",
+        "highlights": [
+          { "text": "お水", "meaning": "水（禮貌說法）", "type": "vocab" },
+          { "text": "お願いします", "meaning": "拜託了", "type": "grammar" }
+        ]
+      },
+      {
+        "speaker": "店員",
+        "speakerName": "店員",
+        "japanese": "少々お待ちください。",
+        "segments": [
+          { "text": "少々", "reading": "しょうしょう" },
+          { "text": "お" },
+          { "text": "待", "reading": "ま" },
+          { "text": "ちください。" }
+        ],
+        "romaji": "Shoushou omachi kudasai.",
+        "translation": "請稍等。",
+        "audioUrl": "/audio/dialogues/d003-5.mp3",
+        "highlights": [
+          { "text": "少々", "meaning": "稍微", "type": "vocab" },
+          { "text": "お待ちください", "meaning": "請等待（敬語）", "type": "grammar" }
+        ]
+      }
+    ],
+    "learningPoints": [
+      {
+        "title": "〜をください",
+        "explanation": "請給我～，用於點餐或購物時"
+      },
+      {
+        "title": "かしこまりました",
+        "explanation": "「わかりました」的敬語，服務業常用"
+      },
+      {
+        "title": "いかがですか",
+        "explanation": "「どうですか」的敬語，用於詢問意見或提供服務"
+      }
+    ],
+    "culturalNote": "在日本餐廳，水通常是免費的。進店時店員會說「いらっしゃいませ」，離開時會說「ありがとうございました」。",
+    "relatedSentences": ["s004"]
+  },
+  {
+    "id": "d004",
+    "title": "問路",
+    "situation": "街上",
+    "context": "在車站附近問路",
+    "difficulty": "beginner",
+    "audioUrl": "/audio/dialogues/d004.mp3",
+    "lines": [
+      {
+        "speaker": "A",
+        "speakerName": "旅客",
+        "japanese": "すみません、駅はどこですか？",
+        "segments": [
+          { "text": "すみません、" },
+          { "text": "駅", "reading": "えき" },
+          { "text": "はどこですか？" }
+        ],
+        "romaji": "Sumimasen, eki wa doko desu ka?",
+        "translation": "不好意思，請問車站在哪裡？",
+        "audioUrl": "/audio/dialogues/d004-1.mp3",
+        "highlights": [
+          { "text": "すみません", "meaning": "不好意思", "type": "vocab" },
+          { "text": "どこですか", "meaning": "在哪裡？", "type": "grammar" }
+        ]
+      },
+      {
+        "speaker": "B",
+        "speakerName": "路人",
+        "japanese": "駅ですか？この道をまっすぐ行ってください。",
+        "segments": [
+          { "text": "駅", "reading": "えき" },
+          { "text": "ですか？この" },
+          { "text": "道", "reading": "みち" },
+          { "text": "をまっすぐ" },
+          { "text": "行", "reading": "い" },
+          { "text": "ってください。" }
+        ],
+        "romaji": "Eki desu ka? Kono michi o massugu itte kudasai.",
+        "translation": "車站嗎？請沿著這條路直走。",
+        "audioUrl": "/audio/dialogues/d004-2.mp3",
+        "highlights": [
+          { "text": "この道", "meaning": "這條路", "type": "vocab" },
+          { "text": "まっすぐ", "meaning": "直直地", "type": "vocab" },
+          { "text": "〜てください", "meaning": "請～", "type": "grammar" }
+        ]
+      },
+      {
+        "speaker": "A",
+        "speakerName": "旅客",
+        "japanese": "まっすぐですね。どのくらいかかりますか？",
+        "segments": [
+          { "text": "まっすぐですね。どのくらいかかりますか？" }
+        ],
+        "romaji": "Massugu desu ne. Dono kurai kakarimasu ka?",
+        "translation": "直走對吧。大概要多久？",
+        "audioUrl": "/audio/dialogues/d004-3.mp3",
+        "highlights": [
+          { "text": "どのくらい", "meaning": "大概多少", "type": "vocab" },
+          { "text": "かかります", "meaning": "花費（時間/金錢）", "type": "vocab" }
+        ]
+      },
+      {
+        "speaker": "B",
+        "speakerName": "路人",
+        "japanese": "歩いて五分くらいです。",
+        "segments": [
+          { "text": "歩", "reading": "ある" },
+          { "text": "いて" },
+          { "text": "五分", "reading": "ごふん" },
+          { "text": "くらいです。" }
+        ],
+        "romaji": "Aruite gofun kurai desu.",
+        "translation": "走路大約五分鐘。",
+        "audioUrl": "/audio/dialogues/d004-4.mp3",
+        "highlights": [
+          { "text": "歩いて", "meaning": "走路", "type": "vocab" },
+          { "text": "五分", "meaning": "五分鐘", "type": "vocab" },
+          { "text": "〜くらい", "meaning": "大約～", "type": "grammar" }
+        ]
+      },
+      {
+        "speaker": "A",
+        "speakerName": "旅客",
+        "japanese": "わかりました。ありがとうございます。",
+        "segments": [
+          { "text": "わかりました。ありがとうございます。" }
+        ],
+        "romaji": "Wakarimashita. Arigatou gozaimasu.",
+        "translation": "我知道了。非常感謝。",
+        "audioUrl": "/audio/dialogues/d004-5.mp3"
+      }
+    ],
+    "learningPoints": [
+      {
+        "title": "〜てください",
+        "explanation": "動詞て形＋ください，表示請求「請～」"
+      },
+      {
+        "title": "どのくらい",
+        "explanation": "詢問程度、數量、時間等「大概多少」"
+      },
+      {
+        "title": "〜くらい",
+        "explanation": "表示大約的數量或程度"
+      }
+    ],
+    "culturalNote": "在日本問路時，先說「すみません」引起對方注意是基本禮儀。日本人通常會很熱心地幫忙指路。",
+    "relatedSentences": ["s005"]
+  },
+  {
+    "id": "d005",
+    "title": "購物",
+    "situation": "便利商店",
+    "context": "在便利商店結帳",
+    "difficulty": "beginner",
+    "audioUrl": "/audio/dialogues/d005.mp3",
+    "lines": [
+      {
+        "speaker": "店員",
+        "speakerName": "店員",
+        "japanese": "いらっしゃいませ。",
+        "segments": [
+          { "text": "いらっしゃいませ。" }
+        ],
+        "romaji": "Irasshaimase.",
+        "translation": "歡迎光臨。",
+        "audioUrl": "/audio/dialogues/d005-1.mp3"
+      },
+      {
+        "speaker": "客人",
+        "speakerName": "客人",
+        "japanese": "これをお願いします。",
+        "segments": [
+          { "text": "これをお" },
+          { "text": "願", "reading": "ねが" },
+          { "text": "いします。" }
+        ],
+        "romaji": "Kore o onegaishimasu.",
+        "translation": "我要買這個。",
+        "audioUrl": "/audio/dialogues/d005-2.mp3",
+        "highlights": [
+          { "text": "これ", "meaning": "這個", "type": "vocab" }
+        ]
+      },
+      {
+        "speaker": "店員",
+        "speakerName": "店員",
+        "japanese": "袋はご利用ですか？",
+        "segments": [
+          { "text": "袋", "reading": "ふくろ" },
+          { "text": "はご" },
+          { "text": "利用", "reading": "りよう" },
+          { "text": "ですか？" }
+        ],
+        "romaji": "Fukuro wa goriyou desu ka?",
+        "translation": "需要袋子嗎？",
+        "audioUrl": "/audio/dialogues/d005-3.mp3",
+        "highlights": [
+          { "text": "袋", "meaning": "袋子", "type": "vocab" },
+          { "text": "ご利用", "meaning": "使用（敬語）", "type": "vocab" }
+        ]
+      },
+      {
+        "speaker": "客人",
+        "speakerName": "客人",
+        "japanese": "いいえ、大丈夫です。",
+        "segments": [
+          { "text": "いいえ、" },
+          { "text": "大丈夫", "reading": "だいじょうぶ" },
+          { "text": "です。" }
+        ],
+        "romaji": "Iie, daijoubu desu.",
+        "translation": "不用，沒關係。",
+        "audioUrl": "/audio/dialogues/d005-4.mp3",
+        "highlights": [
+          { "text": "大丈夫", "meaning": "沒關係/不用", "type": "vocab" }
+        ]
+      },
+      {
+        "speaker": "店員",
+        "speakerName": "店員",
+        "japanese": "三百円になります。",
+        "segments": [
+          { "text": "三百", "reading": "さんびゃく" },
+          { "text": "円", "reading": "えん" },
+          { "text": "になります。" }
+        ],
+        "romaji": "Sanbyaku en ni narimasu.",
+        "translation": "總共三百日圓。",
+        "audioUrl": "/audio/dialogues/d005-5.mp3",
+        "highlights": [
+          { "text": "三百円", "meaning": "三百日圓", "type": "vocab" },
+          { "text": "〜になります", "meaning": "總共是～（敬語）", "type": "grammar" }
+        ]
+      },
+      {
+        "speaker": "客人",
+        "speakerName": "客人",
+        "japanese": "はい、千円でお願いします。",
+        "segments": [
+          { "text": "はい、" },
+          { "text": "千", "reading": "せん" },
+          { "text": "円", "reading": "えん" },
+          { "text": "でお" },
+          { "text": "願", "reading": "ねが" },
+          { "text": "いします。" }
+        ],
+        "romaji": "Hai, sen en de onegaishimasu.",
+        "translation": "好的，這是一千日圓。",
+        "audioUrl": "/audio/dialogues/d005-6.mp3"
+      },
+      {
+        "speaker": "店員",
+        "speakerName": "店員",
+        "japanese": "七百円のお返しです。ありがとうございました。",
+        "segments": [
+          { "text": "七百", "reading": "ななひゃく" },
+          { "text": "円", "reading": "えん" },
+          { "text": "のお" },
+          { "text": "返", "reading": "かえ" },
+          { "text": "しです。ありがとうございました。" }
+        ],
+        "romaji": "Nanahyaku en no okaeshi desu. Arigatou gozaimashita.",
+        "translation": "找您七百日圓。謝謝光臨。",
+        "audioUrl": "/audio/dialogues/d005-7.mp3",
+        "highlights": [
+          { "text": "お返し", "meaning": "找零", "type": "vocab" }
+        ]
+      }
+    ],
+    "learningPoints": [
+      {
+        "title": "〜になります",
+        "explanation": "服務業用語，比「〜です」更禮貌，用於報價格"
+      },
+      {
+        "title": "〜でお願いします",
+        "explanation": "用於付款時，表示「用這個付」"
+      },
+      {
+        "title": "日圓數字",
+        "explanation": "百(ひゃく)、千(せん)、萬(まん)，注意音變：三百(さんびゃく)、六百(ろっぴゃく)"
+      }
+    ],
+    "culturalNote": "日本從2020年開始，塑膠袋要收費。店員會問「袋はご利用ですか」或「レジ袋はいりますか」。自備環保袋是常見的做法。",
+    "relatedSentences": ["s004"]
+  }
+]
